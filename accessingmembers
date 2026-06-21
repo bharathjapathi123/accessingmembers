@@ -1,0 +1,33 @@
+
+class Employee:
+    def __init__(self, emp_id, name, salary):
+        self.emp_id = emp_id
+        self.name = name
+        self.salary = salary
+
+    def display(self):
+        print("Employee ID:", self.emp_id)
+        print("Name:", self.name)
+        print("Salary:", self.salary)
+
+
+class UpdateEmployeeSalary:
+    def update_salary(self, employee, increment):
+        employee.salary += increment
+        print(f"Salary updated by {increment}")
+
+
+# Create Employee object
+emp1 = Employee(101, "John", 50000)
+
+print("Before Salary Update:")
+emp1.display()
+
+# Create UpdateEmployeeSalary object
+updater = UpdateEmployeeSalary()
+
+# Access Employee member and update salary
+updater.update_salary(emp1, 10000)
+
+print("\nAfter Salary Update:")
+emp1.display()
